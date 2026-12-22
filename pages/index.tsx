@@ -179,7 +179,7 @@ export default function Home() {
     "@type": "Person",
     name: "Hooman Yarahmadi",
     jobTitle: "Senior Java Backend Engineer",
-    url: "https://hoomandevp.github.io/personal-website/",
+    url: "https://hoomandevp.github.io/",
     email: "mailto:knight.hooman@gmail.com",
     sameAs: [
       "https://github.com/HoomanDevp",
@@ -219,10 +219,7 @@ export default function Home() {
           content="Java/Spring backend engineering for banking, fintech, distributed systems, transaction correctness, concurrency, and security."
         />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://hoomandevp.github.io/personal-website/" />
         <meta name="twitter:card" content="summary" />
-        <link rel="canonical" href="https://hoomandevp.github.io/personal-website/" />
-        <link rel="icon" href="/personal-website/favicon.svg" type="image/svg+xml" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}

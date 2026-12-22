@@ -6,7 +6,7 @@ A resume-style personal website for **Hooman Yarahmadi**, focused on Java/Spring
 
 The site is deployed with GitHub Pages from the `main` branch:
 
-`https://hoomandevp.github.io/personal-website/`
+[https://hoomandevp.github.io/](https://hoomandevp.github.io/)
 
 ## Highlights
 
